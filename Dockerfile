@@ -8,7 +8,7 @@
 # bundle is always built here from the lockfile. engine-strict (.npmrc) fails
 # the build if this Node doesn't match web/package.json's engines; keep the
 # tag equal to web/.nvmrc. ignore-scripts (.npmrc): no install scripts run.
-FROM --platform=$BUILDPLATFORM docker.io/library/node:24.22.3-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS web
+FROM --platform=$BUILDPLATFORM docker.io/library/node:24.24.0-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 AS web
 WORKDIR /src/web
 COPY web/package.json web/package-lock.json web/.npmrc ./
 RUN npm ci
